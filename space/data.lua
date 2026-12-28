@@ -268,8 +268,12 @@ data:extend{{
 	name = "halo-foundation",
 	subgroup = "artificial-tiles",
 	order = "zz",
+	-- Ground, like the other foundations. With no layer at all, mods that require
+	-- buildings to stand on some kind of tile (Maraxsis does, for most of them)
+	-- refused to let anything be built here.
 	collision_mask = {
 		layers = {
+			ground_tile = true
 		}
 	},
 	layer = 15,

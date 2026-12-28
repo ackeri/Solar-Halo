@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.2.5
+Date: 2026-12-28
+  Bugfixes:
+    - Fixed most buildings, the cargo landing pad among them, being refused on station foundation when
+      Maraxsis is installed. Station foundation now counts as ground, like the other foundations.
+---------------------------------------------------------------------------------------------------
 Version: 1.2.4
 Date: 2026-11-13
   Bugfixes:
